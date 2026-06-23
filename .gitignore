@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Weights - too large for GitHub, share separately
+backend/xception_best.pth
+
+# Node
+frontend/node_modules/
+
+# Generated outputs
+frontend/public/heatmaps/*
+frontend/public/frames/*
+frontend/src/videos.json
+
+# macOS
+.DS_Store

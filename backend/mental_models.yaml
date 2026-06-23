@@ -1,0 +1,157 @@
+fake:
+  temporal_consistency:
+    name: "Zeitliche Konsistenz"
+    target_regions: ["eyes", "mouth", "general_face"]
+    indicators:
+      - cue: "Gesicht verschiebt sich während Bewegungen"
+        description: "Das Gesicht verschiebt sich leicht oder bewegt sich unnatürlich während Kopfbewegungen."
+      - cue: "Augen driften oder sind falsch ausgerichtet"
+        description: "Die Position der Augen wirkt während Bewegungen inkonsistent oder asymmetrisch."
+      - cue: "Fehlendes Blinzeln"
+        description: "Die Häufigkeit des Blinzelns wirkt unnatürlich oder deutlich reduziert."
+      - cue: "Veränderung der Bartdichte"
+        description: "Gesichtsbehaarung scheint zwischen einzelnen Frames ihre Dichte oder Textur zu verändern."
+      - cue: "Asynchronität von Audio und Video"
+        description: "Stimme und Lippenbewegungen wirken leicht zeitversetzt (Nutzer wägen dies jedoch oft pragmatisch gegen Übertragungsfehler oder Kompression ab)."
+      - cue: "Übertriebene Mundbewegungen"
+        description: "Der Mund öffnet sich weiter oder bewegt sich stärker als für die gesprochene Sprache zu erwarten wäre."
+
+  spatial_integrity:
+    name: "Räumliche Integrität"
+    target_regions: ["silhouette", "nose", "eyes", "accessories", "hands"]
+    indicators:
+      - cue: "Inkonsistente Perspektive"
+        description: "Die Perspektive von Gesicht oder Körper wirkt geometrisch fehlerhaft oder verzerrt."
+      - cue: "Inkonsistente Kinngeometrie"
+        description: "Kinn oder Kieferlinie verändern während Bewegungen subtil ihre Form."
+      - cue: "Hände/Finger erscheinen und verformen sich"
+        description: "Hände tauchen inkonsistent auf oder verschwinden. Finger weisen anatomische Fehler auf (Nutzer nutzen hier das Folk-Model, dass KI Hände schlecht generieren kann)."
+      - cue: "Fehlausgerichtete Gesichtsbereiche"
+        description: "Verschiedene Gesichtsteile (z. B. Nase und Augen) scheinen nicht derselben Perspektive anzugehören."
+      - cue: "Brillen-Stresstest (Geometrie & Reflexion)"
+        description: "Brillenrahmen enden abrupt an den Schläfen, Teile fehlen oder Reflexionen in den Linsen verhalten sich physikalisch unplausibel zur Umgebung."
+
+  texture_and_surface_realism:
+    name: "Textur- und Oberflächenrealismus"
+    target_regions: ["mouth", "general_face"]
+    indicators:
+      - cue: "Weichgezeichnete oder übermäßig glatte Haut"
+        description: "Die Haut wirkt unnatürlich strahlend oder zeigt keine natürlichen Poren und Falten (Haut wirkt 'overdone')."
+      - cue: "Gesicht wirkt zu perfekt"
+        description: "Das Gesicht erscheint übermäßig symmetrisch und ohne natürliche Merkmale wie Muttermale oder Narben."
+      - cue: "Unnatürlich aussehende Zähne"
+        description: "Form, Ausrichtung (z. B. unklare Lage vor/hinter den Lippen) oder Erscheinungsbild der Zähne wirken unrealistisch."
+      - cue: "Glitches oder Verzerrungen im Gesicht"
+        description: "Sichtbare digitale Artefakte, flackernde Texturen oder Pixelstörungen treten im Gesichtsbereich auf."
+
+  lighting_and_environmental_coherence:
+    name: "Kohärenz von Beleuchtung und Umgebung"
+    target_regions: ["silhouette", "general_face", "background"]
+    indicators:
+      - cue: "Vordergrund-Hintergrund-Abgleich"
+        description: "Die Person wirkt visuell nicht glaubwürdig in die Umgebung eingebettet, oder die Schärfe unterscheidet sich extrem zum Hintergrund (Greenscreen-Effekt)."
+      - cue: "Schräge Schatten und Lichtmuster"
+        description: "Schatten fallen unlogisch aus, bewegen sich nicht synchron mit der Person oder widersprechen der Lichtquelle im Raum."
+      - cue: "Farbveränderungen an den Händen"
+        description: "Hände weisen auffällige Farb- oder Helligkeitsunterschiede im Vergleich zum Gesicht auf."
+
+  behavioural_and_emotional_coherence:
+    name: "Verhaltens- und Emotionskohärenz"
+    target_regions: ["eyes", "general_face"]
+    indicators:
+      - cue: "Gesichtsausdruck ohne Beteiligung der Augen"
+        description: "Lächeln oder Lachen tritt auf, ohne dass sich die Muskulatur um die Augen entsprechend verändert."
+      - cue: "Widerspruch zwischen Gesichtsausdruck und Körpersprache"
+        description: "Gesichtsausdrücke passen nicht zur allgemeinen Körperbewegung."
+      - cue: "Künstliche Makellosigkeit (Perfectional Behavior)"
+        description: "Das Verhalten wirkt übermäßig kontrolliert, zu perfekt, steif oder extrem glatt, ohne menschliche Unregelmäßigkeiten ('artificial polish')."
+
+  global_perceptual_impression:
+    name: "Globaler Wahrnehmungseindruck"
+    target_regions: ["general_face"]
+    indicators:
+      - cue: "Irgendetwas wirkt seltsam"
+        description: "Ein allgemeines intuitives Gefühl, dass das Aussehen der Person nicht ganz stimmt."
+      - cue: "Allgemeines Unbehagen"
+        description: "Ein Gefühl von Unbehagen (Uncanny Valley), während man das Video betrachtet."
+
+  contextual_and_social_verification:
+    name: "Kontextuelle und soziale Verifikation"
+    target_regions: ["comments", "news_environment"]
+    indicators:
+      - cue: "Kommentarspalten-Frühwarnung"
+        description: "Andere Nutzer in den Kommentaren äußern bereits konkrete Zweifel an der Echtheit oder schreiben 'AI/Deepfake'."
+      - cue: "Isolierte Informationsquelle"
+        description: "Das Video ist nur auf einer unbestätigten Social-Media-Plattform auffindbar und fehlt auf offiziellen oder etablierten Nachrichtenkanälen."
+
+real:
+  temporal_consistency:
+    name: "Zeitliche Konsistenz"
+    target_regions: ["eyes", "mouth", "general_face"]
+    indicators:
+      - cue: "Natürliche Augenbewegungen"
+        description: "Augenbewegungen wirken flüssig und mit den Gesichtsausdrücken synchronisiert."
+      - cue: "Natürliches Blinzeln"
+        description: "Häufigkeit und Ablauf des Blinzelns wirken realistisch und menschlich."
+      - cue: "Flüssige Kopfbewegungen"
+        description: "Kopf- und Gesichtsbewegungen erscheinen physikalisch plausibel und natürlich integriert."
+      - cue: "Synchronisierte Sprache und Lippenbewegungen"
+        description: "Lippenbewegungen stimmen mit der Tonspur überein (Nutzer tolerieren kleinere Lags durch Übertragungsfehler)."
+
+  spatial_integrity:
+    name: "Räumliche Integrität"
+    target_regions: ["silhouette", "nose", "eyes", "accessories"]
+    indicators:
+      - cue: "Konsistente Reflexionen"
+        description: "Reflexionen in Brillen, Augen oder auf der Haut verhalten sich plausibel zur Umgebung."
+      - cue: "Stabile Gesichtsgeometrie"
+        description: "Die Proportionen des Gesichts und Accessoires wie Brillen bleiben auch während Bewegungen stabil, lückenlos und korrekt ausgerichtet."
+      - cue: "Kohärente räumliche Ausrichtung"
+        description: "Alle Gesichtsmerkmale sind innerhalb des dreidimensionalen Raums korrekt ausgerichtet."
+
+  texture_and_surface_realism:
+    name: "Textur- und Oberflächenrealismus"
+    target_regions: ["mouth", "general_face"]
+    indicators:
+      - cue: "Natürliche Hauttextur"
+        description: "Die Haut zeigt realistische Details wie sichtbare Poren, feine Linien, Flecken und Falten ohne übermäßige Glättung."
+      - cue: "Natürlich aussehende Zähne"
+        description: "Zähne weisen individuelle Formen, Lücken und natürliche Lichtreflexionen auf."
+      - cue: "Sichtbare Mikro-Unregelmäßigkeiten"
+        description: "Natürliche Details wie kleine Narben, Muttermale oder ungleichmäßige Hauttöne sind erkennbar."
+
+  lighting_and_environmental_coherence:
+    name: "Kohärenz von Beleuchtung und Umgebung"
+    target_regions: ["silhouette", "general_face"]
+    indicators:
+      - cue: "Konsistente Beleuchtung"
+        description: "Die Beleuchtung des Gesichts und der umgebenden Szene wirkt stimmig und zusammenhängend (Schatten bewegen sich logisch mit der Person)."
+
+  behavioural_and_emotional_coherence:
+    name: "Verhaltens- und Emotionskohärenz"
+    target_regions: ["eyes", "general_face"]
+    indicators:
+      - cue: "Natürliche Gesichtsausdrücke"
+        description: "Gesichtsausdrücke wirken konsistent und passend zum emotionalen Kontext."
+      - cue: "Natürliche Unvollkommenheiten"
+        description: "Kleine Imperfektionen wie Schniefen, nervöse Gesten (Zappeln, Kratzen, Thigh-Stroking), starker Akzent oder unperfekte Artikulation werden als realistisches Verhalten interpretiert."
+      - cue: "Übereinstimmung von Gesichtsausdruck und Körpersprache"
+        description: "Gestik, Körperhaltung und Gesichtsausdrücke sind natürlich aufeinander abgestimmt."
+
+  global_perceptual_impression:
+    name: "Globaler Wahrnehmungseindruck"
+    target_regions: ["general_face"]
+    indicators:
+      - cue: "Nichts wirkt ungewöhnlich"
+        description: "Es werden keine auffälligen digitalen Inkonsistenzen oder Artefakte wahrgenommen."
+      - cue: "Keine erkennbaren Unstimmigkeiten"
+        description: "Das Video wirkt authentisch und zeigt keine verdächtigen visuellen Merkmale."
+
+  contextual_and_social_verification:
+    name: "Kontextuelle und soziale Verifikation"
+    target_regions: ["comments", "news_environment", "peer_group"]
+    indicators:
+      - cue: "Cross-Source-Plausibilität (Recherche)"
+        description: "Das Thema oder Video lässt sich durch eine pragmatische Websuche (Google) auf offiziellen Kanälen oder etablierten Nachrichtenportalen bestätigen."
+      - cue: "Rückversicherung in der Peer-Group"
+        description: "Vertrauenswürdige Freunde oder wahrgenommene Experten im Umfeld teilen nach Rücksprache die Einschätzung der Authentizität."
