@@ -66,7 +66,7 @@
     },
     "raw_records": [
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_01__outside_talking_still_laughing.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_01__outside_talking_still_laughing.mp4",
             "score_mean": 0.35690387612894964,
             "score_max": 0.9055354595184326,
             "most_suspicious_window_avg": 0.4446,
@@ -77,7 +77,7 @@
             "average_temporal_jitter": 12.4966
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_360.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_360.mp4",
             "score_mean": 0.37318773911549497,
             "score_max": 0.5888160467147827,
             "most_suspicious_window_avg": 0.4202,
@@ -88,7 +88,7 @@
             "average_temporal_jitter": 11.446
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_599.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_599.mp4",
             "score_mean": 0.4053345335026582,
             "score_max": 0.8350996971130371,
             "most_suspicious_window_avg": 0.4339,
@@ -99,7 +99,7 @@
             "average_temporal_jitter": 8.2114
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_980.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_980.mp4",
             "score_mean": 0.6646313002476325,
             "score_max": 0.9106988906860352,
             "most_suspicious_window_avg": 0.6442,
@@ -110,7 +110,7 @@
             "average_temporal_jitter": 3.5553
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_06__exit_phone_room.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_06__exit_phone_room.mp4",
             "score_mean": 0.40554537400603297,
             "score_max": 0.9342577457427979,
             "most_suspicious_window_avg": 0.4569,
@@ -121,7 +121,7 @@
             "average_temporal_jitter": 4.1798
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_942.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_942.mp4",
             "score_mean": 0.07982219298454848,
             "score_max": 0.4536370635032654,
             "most_suspicious_window_avg": 0.0832,
@@ -132,7 +132,7 @@
             "average_temporal_jitter": 3.8327
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_15__walking_and_outside_surprised.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_15__walking_and_outside_surprised.mp4",
             "score_mean": 0.4669454764827328,
             "score_max": 0.8054057955741882,
             "most_suspicious_window_avg": 0.6138,
@@ -143,7 +143,7 @@
             "average_temporal_jitter": 12.8171
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_05__podium_speech_happy.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_05__podium_speech_happy.mp4",
             "score_mean": 0.6788297870920764,
             "score_max": 0.9646878242492676,
             "most_suspicious_window_avg": 0.7824,
@@ -154,7 +154,7 @@
             "average_temporal_jitter": 7.4427
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_175.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_175.mp4",
             "score_mean": 0.6026078747475848,
             "score_max": 0.8962641954421997,
             "most_suspicious_window_avg": 0.6632,
@@ -165,7 +165,7 @@
             "average_temporal_jitter": 5.2615
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_16__walking_down_indoor_hall_disgust.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_16__walking_down_indoor_hall_disgust.mp4",
             "score_mean": 0.37946451934495645,
             "score_max": 0.8281360864639282,
             "most_suspicious_window_avg": 0.477,
@@ -176,7 +176,7 @@
             "average_temporal_jitter": 15.3168
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_05__kitchen_still.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_05__kitchen_still.mp4",
             "score_mean": 0.38536215598805473,
             "score_max": 0.7499625086784363,
             "most_suspicious_window_avg": 0.5069,
@@ -187,7 +187,7 @@
             "average_temporal_jitter": 4.2206
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_439.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_439.mp4",
             "score_mean": 0.5096702640575748,
             "score_max": 0.9418036937713623,
             "most_suspicious_window_avg": 0.5604,
@@ -198,7 +198,7 @@
             "average_temporal_jitter": 6.1288
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_969.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_969.mp4",
             "score_mean": 0.595329940939943,
             "score_max": 0.8194686770439148,
             "most_suspicious_window_avg": 0.6069,
@@ -209,7 +209,7 @@
             "average_temporal_jitter": 2.1226
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_21__kitchen_pan.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_21__kitchen_pan.mp4",
             "score_mean": 0.5089916010697683,
             "score_max": 0.8978325128555298,
             "most_suspicious_window_avg": 0.5302,
@@ -220,7 +220,7 @@
             "average_temporal_jitter": 10.5626
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_835.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_835.mp4",
             "score_mean": 0.4675548500541983,
             "score_max": 0.9507510662078857,
             "most_suspicious_window_avg": 0.5492,
@@ -231,7 +231,7 @@
             "average_temporal_jitter": 6.2049
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_24__podium_speech_happy.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_24__podium_speech_happy.mp4",
             "score_mean": 0.27770967769448635,
             "score_max": 0.8817945718765259,
             "most_suspicious_window_avg": 0.3865,
@@ -242,7 +242,7 @@
             "average_temporal_jitter": 14.4633
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_13__podium_speech_happy.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_13__podium_speech_happy.mp4",
             "score_mean": 0.272036231248014,
             "score_max": 0.666723370552063,
             "most_suspicious_window_avg": 0.3636,
@@ -253,7 +253,7 @@
             "average_temporal_jitter": 15.1593
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_206.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_206.mp4",
             "score_mean": 0.7357358013590177,
             "score_max": 0.9898624420166016,
             "most_suspicious_window_avg": 0.7614,
@@ -264,7 +264,7 @@
             "average_temporal_jitter": 2.3414
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_945.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_945.mp4",
             "score_mean": 0.7768142340230006,
             "score_max": 0.979878306388855,
             "most_suspicious_window_avg": 0.837,
@@ -275,7 +275,7 @@
             "average_temporal_jitter": 6.5727
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_986.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_986.mp4",
             "score_mean": 0.32349997226681027,
             "score_max": 0.7977375984191895,
             "most_suspicious_window_avg": 0.428,
@@ -286,7 +286,7 @@
             "average_temporal_jitter": 3.9101
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_23__exit_phone_room.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_23__exit_phone_room.mp4",
             "score_mean": 0.44447942808562635,
             "score_max": 0.8718469738960266,
             "most_suspicious_window_avg": 0.5935,
@@ -297,7 +297,7 @@
             "average_temporal_jitter": 3.3577
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_159.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_159.mp4",
             "score_mean": 0.32784224149178376,
             "score_max": 0.6753165125846863,
             "most_suspicious_window_avg": 0.3376,
@@ -308,7 +308,7 @@
             "average_temporal_jitter": 3.1764
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_19__outside_talking_pan_laughing.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_19__outside_talking_pan_laughing.mp4",
             "score_mean": 0.4967766135931015,
             "score_max": 0.8059644103050232,
             "most_suspicious_window_avg": 0.5461,
@@ -319,7 +319,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_588.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_588.mp4",
             "score_mean": 0.3572949436870781,
             "score_max": 0.579001247882843,
             "most_suspicious_window_avg": 0.3724,
@@ -330,7 +330,7 @@
             "average_temporal_jitter": 5.6561
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_210.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_210.mp4",
             "score_mean": 0.697473084287984,
             "score_max": 0.9593963027000427,
             "most_suspicious_window_avg": 0.7388,
@@ -341,7 +341,7 @@
             "average_temporal_jitter": 3.0551
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_08__walk_down_hall_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_08__walk_down_hall_angry.mp4",
             "score_mean": 0.3864186972139343,
             "score_max": 0.8901093006134033,
             "most_suspicious_window_avg": 0.5542,
@@ -352,7 +352,7 @@
             "average_temporal_jitter": 0.0
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_06__walking_and_outside_surprised.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_06__walking_and_outside_surprised.mp4",
             "score_mean": 0.3878442651646979,
             "score_max": 0.7903663516044617,
             "most_suspicious_window_avg": 0.5476,
@@ -363,7 +363,7 @@
             "average_temporal_jitter": 15.4122
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_15__talking_angry_couch.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_15__talking_angry_couch.mp4",
             "score_mean": 0.5702544547868579,
             "score_max": 0.9725937843322754,
             "most_suspicious_window_avg": 0.6996,
@@ -374,7 +374,7 @@
             "average_temporal_jitter": 9.4476
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_288.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_288.mp4",
             "score_mean": 0.6612368822097778,
             "score_max": 0.9939363598823547,
             "most_suspicious_window_avg": 0.7004,
@@ -385,7 +385,7 @@
             "average_temporal_jitter": 2.6278
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_263.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_263.mp4",
             "score_mean": 0.44180540814995767,
             "score_max": 0.8977184295654297,
             "most_suspicious_window_avg": 0.4696,
@@ -396,7 +396,7 @@
             "average_temporal_jitter": 11.0932
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_23__walk_down_hall_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_23__walk_down_hall_angry.mp4",
             "score_mean": 0.5994927800716238,
             "score_max": 0.8201220035552979,
             "most_suspicious_window_avg": 0.637,
@@ -407,7 +407,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_712.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_712.mp4",
             "score_mean": 0.27529430097422086,
             "score_max": 0.5144298076629639,
             "most_suspicious_window_avg": 0.3222,
@@ -418,7 +418,7 @@
             "average_temporal_jitter": 4.3712
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_128.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_128.mp4",
             "score_mean": 0.6069273413444052,
             "score_max": 0.8997771739959717,
             "most_suspicious_window_avg": 0.6876,
@@ -429,7 +429,7 @@
             "average_temporal_jitter": 3.9287
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_25__podium_speech_happy.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_25__podium_speech_happy.mp4",
             "score_mean": 0.49124727291227493,
             "score_max": 0.9661255478858948,
             "most_suspicious_window_avg": 0.6271,
@@ -440,7 +440,7 @@
             "average_temporal_jitter": 8.1502
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_10__walk_down_hall_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_10__walk_down_hall_angry.mp4",
             "score_mean": 0.583449585427498,
             "score_max": 0.980252206325531,
             "most_suspicious_window_avg": 0.7765,
@@ -451,7 +451,7 @@
             "average_temporal_jitter": 0.0
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_02__exit_phone_room.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_02__exit_phone_room.mp4",
             "score_mean": 0.4760753756761551,
             "score_max": 0.8852972984313965,
             "most_suspicious_window_avg": 0.4921,
@@ -462,7 +462,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_062.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_062.mp4",
             "score_mean": 0.5870922598345526,
             "score_max": 0.9131269454956055,
             "most_suspicious_window_avg": 0.604,
@@ -473,7 +473,7 @@
             "average_temporal_jitter": 2.5879
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_12__walking_outside_cafe_disgusted.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_12__walking_outside_cafe_disgusted.mp4",
             "score_mean": 0.5608170464634895,
             "score_max": 0.786746084690094,
             "most_suspicious_window_avg": 0.6046,
@@ -484,7 +484,7 @@
             "average_temporal_jitter": 3.9946
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_21__walking_down_street_outside_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_21__walking_down_street_outside_angry.mp4",
             "score_mean": 0.6480362746450636,
             "score_max": 0.9427104592323303,
             "most_suspicious_window_avg": 0.7123,
@@ -495,7 +495,7 @@
             "average_temporal_jitter": 3.9227
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_07__talking_angry_couch.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_07__talking_angry_couch.mp4",
             "score_mean": 0.535829451624994,
             "score_max": 0.7745841145515442,
             "most_suspicious_window_avg": 0.6194,
@@ -506,7 +506,7 @@
             "average_temporal_jitter": 9.1906
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_066.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_066.mp4",
             "score_mean": 0.548335082572082,
             "score_max": 0.8708217740058899,
             "most_suspicious_window_avg": 0.5751,
@@ -517,7 +517,7 @@
             "average_temporal_jitter": 3.3196
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_28__exit_phone_room.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_28__exit_phone_room.mp4",
             "score_mean": 0.3572600318584591,
             "score_max": 0.9540097713470459,
             "most_suspicious_window_avg": 0.4624,
@@ -528,7 +528,7 @@
             "average_temporal_jitter": 5.7473
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_18__outside_talking_pan_laughing.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_18__outside_talking_pan_laughing.mp4",
             "score_mean": 0.22540289727654658,
             "score_max": 0.5883486270904541,
             "most_suspicious_window_avg": 0.2489,
@@ -539,7 +539,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_716.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_716.mp4",
             "score_mean": 0.3869458951410793,
             "score_max": 0.8252708911895752,
             "most_suspicious_window_avg": 0.5027,
@@ -550,7 +550,7 @@
             "average_temporal_jitter": 3.4356
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_08__podium_speech_happy.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_08__podium_speech_happy.mp4",
             "score_mean": 0.27637563459575176,
             "score_max": 0.8175854086875916,
             "most_suspicious_window_avg": 0.3842,
@@ -561,7 +561,7 @@
             "average_temporal_jitter": 8.7284
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_529.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_529.mp4",
             "score_mean": 0.44308632547440735,
             "score_max": 0.6953266263008118,
             "most_suspicious_window_avg": 0.4679,
@@ -572,7 +572,7 @@
             "average_temporal_jitter": 8.7072
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_677.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_677.mp4",
             "score_mean": 0.6283412249315352,
             "score_max": 0.9330170750617981,
             "most_suspicious_window_avg": 0.5888,
@@ -583,7 +583,7 @@
             "average_temporal_jitter": 12.0558
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_878.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_878.mp4",
             "score_mean": 0.41015472888946536,
             "score_max": 0.7498534917831421,
             "most_suspicious_window_avg": 0.458,
@@ -594,7 +594,7 @@
             "average_temporal_jitter": 5.2771
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_18__podium_speech_happy.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_18__podium_speech_happy.mp4",
             "score_mean": 0.662371969781816,
             "score_max": 0.9845156669616699,
             "most_suspicious_window_avg": 0.745,
@@ -605,7 +605,7 @@
             "average_temporal_jitter": 11.2367
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_10__walking_down_street_outside_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_10__walking_down_street_outside_angry.mp4",
             "score_mean": 0.6751275605230189,
             "score_max": 0.9182554483413696,
             "most_suspicious_window_avg": 0.7333,
@@ -616,7 +616,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_02__talking_against_wall.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_02__talking_against_wall.mp4",
             "score_mean": 0.03510313458162162,
             "score_max": 0.15778441727161407,
             "most_suspicious_window_avg": 0.0452,
@@ -627,7 +627,7 @@
             "average_temporal_jitter": 3.6716
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_109.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_109.mp4",
             "score_mean": 0.1950219865888357,
             "score_max": 0.46394357085227966,
             "most_suspicious_window_avg": 0.1945,
@@ -638,7 +638,7 @@
             "average_temporal_jitter": 2.1851
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_25__walking_down_street_outside_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_25__walking_down_street_outside_angry.mp4",
             "score_mean": 0.6132477601600248,
             "score_max": 0.8443012237548828,
             "most_suspicious_window_avg": 0.6873,
@@ -649,7 +649,7 @@
             "average_temporal_jitter": 0.0
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_651.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_651.mp4",
             "score_mean": 0.41368511577065176,
             "score_max": 0.9176713228225708,
             "most_suspicious_window_avg": 0.4189,
@@ -660,7 +660,7 @@
             "average_temporal_jitter": 10.0211
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_321.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_321.mp4",
             "score_mean": 0.3667480151512121,
             "score_max": 0.8226306438446045,
             "most_suspicious_window_avg": 0.4044,
@@ -671,7 +671,7 @@
             "average_temporal_jitter": 2.321
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_06__walking_outside_cafe_disgusted.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_06__walking_outside_cafe_disgusted.mp4",
             "score_mean": 0.6532521024346352,
             "score_max": 0.8943787217140198,
             "most_suspicious_window_avg": 0.7171,
@@ -682,7 +682,7 @@
             "average_temporal_jitter": 4.2059
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_17__talking_angry_couch.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_17__talking_angry_couch.mp4",
             "score_mean": 0.37756111447445373,
             "score_max": 0.9786084294319153,
             "most_suspicious_window_avg": 0.5451,
@@ -693,7 +693,7 @@
             "average_temporal_jitter": 6.7631
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_254.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_254.mp4",
             "score_mean": 0.3841312124297537,
             "score_max": 0.6154425144195557,
             "most_suspicious_window_avg": 0.3973,
@@ -704,7 +704,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_644.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_644.mp4",
             "score_mean": 0.42618662784142153,
             "score_max": 0.9397883415222168,
             "most_suspicious_window_avg": 0.4948,
@@ -715,7 +715,7 @@
             "average_temporal_jitter": 4.3161
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_20__walking_down_street_outside_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_20__walking_down_street_outside_angry.mp4",
             "score_mean": 0.3967727575808355,
             "score_max": 0.8250569105148315,
             "most_suspicious_window_avg": 0.5659,
@@ -726,7 +726,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_456.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_456.mp4",
             "score_mean": 0.3241439223198629,
             "score_max": 0.6838259696960449,
             "most_suspicious_window_avg": 0.3595,
@@ -737,7 +737,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_522.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_522.mp4",
             "score_mean": 0.6751544661819935,
             "score_max": 0.9237083196640015,
             "most_suspicious_window_avg": 0.6905,
@@ -748,7 +748,7 @@
             "average_temporal_jitter": 1.9062
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_10__talking_against_wall.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_10__talking_against_wall.mp4",
             "score_mean": 0.31694840710016264,
             "score_max": 0.7385736107826233,
             "most_suspicious_window_avg": 0.3897,
@@ -759,7 +759,7 @@
             "average_temporal_jitter": 3.1816
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_866.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_866.mp4",
             "score_mean": 0.5196342047523049,
             "score_max": 0.8776871562004089,
             "most_suspicious_window_avg": 0.5288,
@@ -770,7 +770,7 @@
             "average_temporal_jitter": 14.0749
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_05__walking_down_street_outside_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_05__walking_down_street_outside_angry.mp4",
             "score_mean": 0.5597594061441589,
             "score_max": 0.8648248314857483,
             "most_suspicious_window_avg": 0.6007,
@@ -781,7 +781,7 @@
             "average_temporal_jitter": 0.0
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_469.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_469.mp4",
             "score_mean": 0.5351615441696984,
             "score_max": 0.7531723976135254,
             "most_suspicious_window_avg": 0.5774,
@@ -792,7 +792,7 @@
             "average_temporal_jitter": 7.1261
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_06__kitchen_pan.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_06__kitchen_pan.mp4",
             "score_mean": 0.5900044669707616,
             "score_max": 0.9773762226104736,
             "most_suspicious_window_avg": 0.6545,
@@ -803,7 +803,7 @@
             "average_temporal_jitter": 10.1892
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_01__kitchen_still.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_01__kitchen_still.mp4",
             "score_mean": 0.10531353750438602,
             "score_max": 0.35851410031318665,
             "most_suspicious_window_avg": 0.1359,
@@ -814,7 +814,7 @@
             "average_temporal_jitter": 9.3504
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_253.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_253.mp4",
             "score_mean": 0.30581233086174026,
             "score_max": 0.6310679316520691,
             "most_suspicious_window_avg": 0.3301,
@@ -825,7 +825,7 @@
             "average_temporal_jitter": 9.76
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_27__kitchen_pan.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_27__kitchen_pan.mp4",
             "score_mean": 0.29910820194830495,
             "score_max": 0.6412180066108704,
             "most_suspicious_window_avg": 0.3156,
@@ -836,7 +836,7 @@
             "average_temporal_jitter": 14.2618
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_19__kitchen_pan.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_19__kitchen_pan.mp4",
             "score_mean": 0.644082088470459,
             "score_max": 0.9839339852333069,
             "most_suspicious_window_avg": 0.6956,
@@ -847,7 +847,7 @@
             "average_temporal_jitter": 9.6387
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_23__talking_against_wall.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_23__talking_against_wall.mp4",
             "score_mean": 0.243937099541443,
             "score_max": 0.7348398566246033,
             "most_suspicious_window_avg": 0.3215,
@@ -858,7 +858,7 @@
             "average_temporal_jitter": 5.7128
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_09__walk_down_hall_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_09__walk_down_hall_angry.mp4",
             "score_mean": 0.4348157002560554,
             "score_max": 0.7954522371292114,
             "most_suspicious_window_avg": 0.5376,
@@ -869,7 +869,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_22__outside_talking_still_laughing.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_22__outside_talking_still_laughing.mp4",
             "score_mean": 0.27226616768166423,
             "score_max": 0.6734861135482788,
             "most_suspicious_window_avg": 0.3061,
@@ -880,7 +880,7 @@
             "average_temporal_jitter": 5.537
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_585.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_585.mp4",
             "score_mean": 0.30254212601964053,
             "score_max": 0.8266951441764832,
             "most_suspicious_window_avg": 0.3275,
@@ -891,7 +891,7 @@
             "average_temporal_jitter": 4.6492
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_183.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_183.mp4",
             "score_mean": 0.36276587356741613,
             "score_max": 0.7859345078468323,
             "most_suspicious_window_avg": 0.4167,
@@ -902,7 +902,7 @@
             "average_temporal_jitter": 7.8228
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_26__outside_talking_pan_laughing.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_26__outside_talking_pan_laughing.mp4",
             "score_mean": 0.19369899386421163,
             "score_max": 0.5703915953636169,
             "most_suspicious_window_avg": 0.2509,
@@ -913,7 +913,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_222.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_222.mp4",
             "score_mean": 0.3173987170282219,
             "score_max": 0.8596282005310059,
             "most_suspicious_window_avg": 0.3401,
@@ -924,7 +924,7 @@
             "average_temporal_jitter": 2.7602
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_14__walk_down_hall_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_14__walk_down_hall_angry.mp4",
             "score_mean": 0.6970258297828528,
             "score_max": 0.9744670391082764,
             "most_suspicious_window_avg": 0.7995,
@@ -935,7 +935,7 @@
             "average_temporal_jitter": 0.0
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_035.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_035.mp4",
             "score_mean": 0.5186937438516781,
             "score_max": 0.9481642246246338,
             "most_suspicious_window_avg": 0.5723,
@@ -946,7 +946,7 @@
             "average_temporal_jitter": 3.4971
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_974.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_974.mp4",
             "score_mean": 0.2750738259320232,
             "score_max": 0.7232491970062256,
             "most_suspicious_window_avg": 0.2303,
@@ -957,7 +957,7 @@
             "average_temporal_jitter": 6.0951
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_17__kitchen_pan.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_17__kitchen_pan.mp4",
             "score_mean": 0.29757789853546357,
             "score_max": 0.8838792443275452,
             "most_suspicious_window_avg": 0.3375,
@@ -968,7 +968,7 @@
             "average_temporal_jitter": 7.7418
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_03__outside_talking_pan_laughing.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_03__outside_talking_pan_laughing.mp4",
             "score_mean": 0.43112077626089257,
             "score_max": 0.7698973417282104,
             "most_suspicious_window_avg": 0.4785,
@@ -979,7 +979,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_09__walking_down_street_outside_angry.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_09__walking_down_street_outside_angry.mp4",
             "score_mean": 0.4046415565787135,
             "score_max": 0.7705835103988647,
             "most_suspicious_window_avg": 0.5858,
@@ -990,7 +990,7 @@
             "average_temporal_jitter": 0.0
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_633.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_633.mp4",
             "score_mean": 0.49764467775821686,
             "score_max": 0.9173259139060974,
             "most_suspicious_window_avg": 0.5171,
@@ -1001,7 +1001,7 @@
             "average_temporal_jitter": 9.8742
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_828.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_828.mp4",
             "score_mean": 0.57000444219871,
             "score_max": 0.9213398098945618,
             "most_suspicious_window_avg": 0.5937,
@@ -1012,7 +1012,7 @@
             "average_temporal_jitter": 3.1707
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_192.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_192.mp4",
             "score_mean": 0.38959508165717127,
             "score_max": 0.7056502103805542,
             "most_suspicious_window_avg": 0.4041,
@@ -1023,7 +1023,7 @@
             "average_temporal_jitter": 5.319
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_435.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_435.mp4",
             "score_mean": 0.616230592597276,
             "score_max": 0.9585297107696533,
             "most_suspicious_window_avg": 0.7077,
@@ -1034,7 +1034,7 @@
             "average_temporal_jitter": 3.3314
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_06__walking_down_indoor_hall_disgust.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_06__walking_down_indoor_hall_disgust.mp4",
             "score_mean": 0.6093269011167728,
             "score_max": 0.941430389881134,
             "most_suspicious_window_avg": 0.7233,
@@ -1045,7 +1045,7 @@
             "average_temporal_jitter": 19.2534
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_05__outside_talking_still_laughing.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_05__outside_talking_still_laughing.mp4",
             "score_mean": 0.5648617616388947,
             "score_max": 0.9101251363754272,
             "most_suspicious_window_avg": 0.614,
@@ -1056,7 +1056,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_554.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_554.mp4",
             "score_mean": 0.5943586698600224,
             "score_max": 0.9328961968421936,
             "most_suspicious_window_avg": 0.6144,
@@ -1067,7 +1067,7 @@
             "average_temporal_jitter": 5.0452
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_434.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_434.mp4",
             "score_mean": 0.6047645288964977,
             "score_max": 0.8967345952987671,
             "most_suspicious_window_avg": 0.6373,
@@ -1078,7 +1078,7 @@
             "average_temporal_jitter": 3.9245
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_150.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_150.mp4",
             "score_mean": 0.4388877763863533,
             "score_max": 0.6741730570793152,
             "most_suspicious_window_avg": 0.485,
@@ -1089,7 +1089,7 @@
             "average_temporal_jitter": 3.0205
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_02__meeting_serious.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_02__meeting_serious.mp4",
             "score_mean": 0.4929157337456038,
             "score_max": 0.5700929164886475,
             "most_suspicious_window_avg": 0.4978,
@@ -1100,7 +1100,7 @@
             "average_temporal_jitter": null
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_21__talking_angry_couch.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_21__talking_angry_couch.mp4",
             "score_mean": 0.6924794140187177,
             "score_max": 0.9680109024047852,
             "most_suspicious_window_avg": 0.775,
@@ -1111,7 +1111,7 @@
             "average_temporal_jitter": 15.615
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_033.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_033.mp4",
             "score_mean": 0.6357925076175619,
             "score_max": 0.9283639192581177,
             "most_suspicious_window_avg": 0.6625,
@@ -1122,7 +1122,7 @@
             "average_temporal_jitter": 2.5527
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_437.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_437.mp4",
             "score_mean": 0.6566442541778088,
             "score_max": 0.9328930377960205,
             "most_suspicious_window_avg": 0.683,
@@ -1133,7 +1133,7 @@
             "average_temporal_jitter": 8.8973
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_392.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_392.mp4",
             "score_mean": 0.3693430989980698,
             "score_max": 0.9458367228507996,
             "most_suspicious_window_avg": 0.5838,
@@ -1144,7 +1144,7 @@
             "average_temporal_jitter": 7.1337
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/yt_147.mp4",
+            "path": "frontend/public/mixed_auth_baseline/yt_147.mp4",
             "score_mean": 0.03315579229965806,
             "score_max": 0.2727667987346649,
             "most_suspicious_window_avg": 0.0538,
@@ -1155,7 +1155,7 @@
             "average_temporal_jitter": 4.998
         },
         {
-            "path": "/Users/klugscheisse/Documents/ba/deepfake_detection/frontend/public/mixed_auth_baseline/ac_21__talking_against_wall.mp4",
+            "path": "frontend/public/mixed_auth_baseline/ac_21__talking_against_wall.mp4",
             "score_mean": 0.3065042153241173,
             "score_max": 0.7034677267074585,
             "most_suspicious_window_avg": 0.3563,
