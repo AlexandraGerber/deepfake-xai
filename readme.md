@@ -4,7 +4,7 @@ Bachelor thesis project — Technische Hochschule Nürnberg, 2026, Tatjana Kim.
 
 ## Requirements
 
-- [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or Anaconda
+- [Miniconda](https://docs.conda.io/en/latest/miniconda.html) oder Anaconda
 - Gemini API key ([get one here](https://aistudio.google.com/))
 - `xception_best.pth` weights file (separat geteilt)
 - Videos zur Analyse (separat geteilt)
