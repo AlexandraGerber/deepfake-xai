@@ -1,45 +1,66 @@
 # Deepfake Detection & Explanation Pipeline
 
-Bachelor thesis project — Technische Hochschule Nürnberg, 2026.
+Bachelor thesis project — Technische Hochschule Nürnberg, 2026, Tatjana Kim.
 
 ## Requirements
 
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-- A Gemini API key ([get one here](https://aistudio.google.com/))
-- The `xception_best.pth` weights file (shared separately)
+- [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or Anaconda
+- Gemini API key ([get one here](https://aistudio.google.com/))
+- `xception_best.pth` weights file (separat geteilt)
+- Videos to analyse (separat geteilt)
 
 ## Setup
 
-**1. Clone the repository**
+**1. Repository klonen**
 ```bash
 git clone <repo-url>
 cd <repo-name>
 ```
 
-**2. Add the weights file**
-
-Place `xception_best.pth` in the `backend/` folder.
-
-**3. Create your `.env` file**
+**2. Conda-Umgebung ersetellen und aktivieren**
 ```bash
-cp .env.example .env
-```
-Then open `.env` and add your Gemini API key.
-
-**4. Add your videos**
-
-Place the videos you want to analyse in `frontend/public/videos/`.
-
-**5. Start the app**
-```bash
-docker compose up --build
+conda env create -n deepfake_detection_explanation python=3.10
+conda activate deepfake_detection_explanation
 ```
 
-The first build takes a few minutes. After that:
-- Frontend: http://localhost:5173
-- Backend runs automatically on start
+**3. Dependencies installieren**
+```bash
+pip install -r requirements.txt
+```
 
-## Note on Apple Silicon
+**4. Weights hinzufügen**
 
-The container is built for `linux/amd64`. On Apple Silicon Macs, Docker Desktop 
-handles this automatically via Rosetta — no extra steps needed.
+`xception_best.pth` in `backend/` Ordner platzieren.
+
+**4.`.env` File mit Gemini-API-Key erstellen**
+
+
+**5.Frontend dependencies installieren**
+```bash
+cd frontend
+npm install
+```
+
+## Pipeline ausführen. 
+
+**Analyse von Videos:**
+Um Videos zu analysieren und Erklärungen zu generieren muss das Haupt-Analyse-Skript `analyse_vidos.py` aus dem backend Ordner ausgeführt werden. 
+```bash
+cd backend
+python analyse_videos.py
+```
+
+**Erklärungen generieren:**
+Sobald die Pipeline mindestens einmal durchgelaufen ist, bzw. solange die JSON-Datei vorhanden ist, in der die Video Stats aufgelistet sind, kann man auch die Erklärungen allein neu generieren lassen.
+```bash
+cd backend
+python analyse_videos.py --mode explain
+```
+
+**Frontend starten:**
+Um die Videos, Heatmaps und Erklärungen in der gleichen visuellen Form wie in der User-Studie anzuzeigen, muss das Frontend gestartet werden:
+```bash
+cd frontend
+npm run dev
+```
+Interface dann im Browser öffnen. 
