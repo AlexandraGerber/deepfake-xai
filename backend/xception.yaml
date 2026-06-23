@@ -1,8 +1,8 @@
 # log dir 
-log_dir: /Users/klugscheisse/Documents/ba/deepfake_detection/backend
+log_dir: backend
 
 # model setting
-pretrained: /Users/klugscheisse/Documents/ba/deepfake_detection/backend/xception_best.pth  # path to a pre-trained model, if using one
+pretrained: backend/xception_best.pth  # path to a pre-trained model, if using one
 model_name: xception   # model name
 backbone_name: xception  # backbone name
 

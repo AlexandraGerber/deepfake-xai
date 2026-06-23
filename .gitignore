@@ -16,4 +16,6 @@ frontend/public/frames/*
 frontend/src/videos.json
 
 # macOS
-.DS_Store
+.DS_Storefrontend/public/mixed_auth_baseline/
+frontend/public/videos/
+frontend/public/test/
