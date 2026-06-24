@@ -5,7 +5,7 @@ Bachelor thesis project — Technische Hochschule Nürnberg, 2026, Tatjana Kim.
 ## Requirements
 
 - [Miniconda](https://docs.conda.io/en/latest/miniconda.html) oder Anaconda
-- Gemini API key ([get one here](https://aistudio.google.com/))
+- Gemini API key ([hier Key holen: ](https://aistudio.google.com/))
 - `xception_best.pth` weights file (separat geteilt)
 - Videos zur Analyse (separat geteilt)
 
@@ -13,8 +13,8 @@ Bachelor thesis project — Technische Hochschule Nürnberg, 2026, Tatjana Kim.
 
 **1. Repository klonen**
 ```bash
-git clone <repo-url>
-cd <repo-name>
+git clone https://github.com/tomfiddle/deepfake_detection_explanation.git
+cd deepfake_detection_explanation
 ```
 
 **2. Conda-Umgebung ersetellen und aktivieren**
